@@ -1,0 +1,6 @@
+{
+  "name": "فەرموودەکانی پێغەمبەر (ﷺ) - Hadiths Library",
+  "description": "پلاتفۆرمی فەرموودەکانی پێغەمبەر (ﷺ) بۆ تەتەڵەکردن، گەڕان و زیادکردنی فەرموودەکان بەپێی کتێبە سەرەکییەکان لەگەڵ چاودێری کردنی دەسەڵاتدار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
